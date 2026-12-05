@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "OfficeCoins",
+    "slug": "officecoins",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.officecoins.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "OfficeCoins uses the camera to scan canteen QR codes."
+      }
+    },
+    "android": {
+      "package": "com.officecoins.mobile",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow OfficeCoins to scan canteen QR codes."
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}
